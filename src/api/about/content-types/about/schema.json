@@ -17,7 +17,30 @@
     },
     "blocks": {
       "type": "dynamiczone",
-      "components": ["shared.media", "shared.quote", "shared.rich-text", "shared.slider"]
+      "components": [
+        "shared.media",
+        "shared.quote",
+        "shared.rich-text",
+        "shared.slider"
+      ]
+    },
+    "description": {
+      "type": "text"
+    },
+    "slogan": {
+      "type": "text"
+    },
+    "telephone": {
+      "type": "text"
+    },
+    "email": {
+      "type": "string"
+    },
+    "address": {
+      "type": "text"
+    },
+    "gmaps_url": {
+      "type": "text"
     }
   }
 }

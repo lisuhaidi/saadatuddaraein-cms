@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "heroimages",
+  "info": {
+    "singularName": "heroimage",
+    "pluralName": "heroimages",
+    "displayName": "Heroimage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "src": {
+      "type": "string"
+    }
+  }
+}
